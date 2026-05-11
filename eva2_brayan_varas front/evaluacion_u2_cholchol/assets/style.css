@@ -1,0 +1,141 @@
+:root{
+  --primary:#095c6b;
+  --secondary:#f2b705;
+  --dark:#102a43;
+  --light:#f7fafc
+}
+
+body{
+  font-family:Arial,Calibri,sans-serif;
+  color:var(--dark);
+  line-height:1.6
+}
+
+.skip-link{
+  position:absolute;
+  top:0;
+  left:0;
+  background:#000;
+  color:#fff;
+  padding:.75rem;
+  z-index:2000
+}
+
+.brand-icon{
+  width:42px;
+  height:42px;
+  border-radius:50%;
+  background:var(--primary);
+  color:#fff;
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  font-size:.9rem
+}
+
+.nav-link{
+  font-weight:600
+}
+
+.hero-section{
+  background:linear-gradient(135deg,var(--primary),#0d8797);
+  color:#fff
+}
+
+.hero-card{
+  background:rgba(255,255,255,.15);
+  border:1px solid rgba(255,255,255,.3);
+  border-radius:24px;
+  padding:2rem;
+  backdrop-filter:blur(6px)
+}
+
+.mini-card{
+  background:#fff;
+  color:var(--dark);
+  border-radius:16px;
+  padding:1rem;
+  text-align:center;
+  font-weight:700
+}
+
+.btn-primary{
+  background:var(--primary);
+  border-color:var(--primary)
+}
+
+.btn-primary:hover,
+.btn-primary:focus{
+  background:#073f4a;
+  border-color:#073f4a
+}
+
+.service-card{
+  transition:transform .2s ease,box-shadow .2s ease;
+  border:0;
+  border-radius:18px
+}
+
+.service-card:hover,
+.service-card:focus-within{
+  transform:translateY(-6px);
+  box-shadow:0 1rem 2rem rgba(0,0,0,.12)
+}
+
+.card{
+  border-radius:18px
+}
+
+.search-box{
+  max-width:720px
+}
+
+.form-control:focus{
+  border-color:var(--primary);
+  box-shadow:0 0 0 .2rem rgba(9,92,107,.2)
+}
+
+footer{
+  background:var(--dark);
+  color:#fff
+}
+
+.alto-contraste{
+  background:#000!important;
+  color:#fff!important
+}
+
+.alto-contraste header,
+.alto-contraste .card,
+.alto-contraste .bg-light,
+.alto-contraste footer{
+  background:#000!important;
+  color:#fff!important;
+  border-color:#fff!important
+}
+
+.alto-contraste .text-muted,
+.alto-contraste .form-text{
+  color:#fff!important
+}
+
+.alto-contraste a,
+.alto-contraste .nav-link{
+  color:#ffe066!important
+}
+
+@media(max-width:768px){
+
+  .display-5{
+    font-size:2rem
+  }
+
+  .hero-card{
+    padding:1.25rem
+  }
+
+  .navbar-brand{
+    font-size:1rem
+  }
+
+}
